@@ -1,0 +1,14 @@
+{
+  "name": "vigil-stock-filings",
+  "description": "Ask who bought or sold a US stock: insiders, members of Congress and large funds, from public filings, with their dates and links.",
+  "owner": {
+    "name": "Reno Labs"
+  },
+  "plugins": [
+    {
+      "name": "stock-filings",
+      "source": "./",
+      "description": "Ask who bought or sold a US stock: insiders, members of Congress and large funds, from public filings, with their dates and links."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "stock-filings",
+  "displayName": "Vigil Stock Filings",
+  "version": "0.1.0",
+  "description": "Ask who bought or sold a US stock: insiders, members of Congress and large funds, from public filings, with their dates and links.",
+  "author": {
+    "name": "Reno Labs"
+  },
+  "license": "MIT",
+  "homepage": "https://vigilstocks.com",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://renolabshq.com/vigil/privacy"
+}

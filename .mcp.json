@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vigil-filings": {
+      "type": "http",
+      "url": "https://vigil-mcp.renoneto.workers.dev/oauth/mcp"
+    }
+  }
+}
